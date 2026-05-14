@@ -1,4 +1,4 @@
-FROM centos:stream9
+FROM quay.io/centos/centos:stream9
 
 # Install base tools
 RUN dnf install -y epel-release && \
